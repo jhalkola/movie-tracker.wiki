@@ -91,11 +91,13 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 ---
 
-The movie tracker web API works as a database where you can add, search, update and delete movies and series. The movies and series can be searched from the database based on different features. If the added item is already released, the API tries to retrieve its IMDb score. Items are grouped first based on type (movie or series) and after that based on genres. The API offers implementation of a user. Any user can add movies to the database, but only moderator or the user who added the movie can remove or update it.
 
-There are a lot of upcoming movies and series which would be interesting to watch but it is often hard to remember them or their release dates. It is also nice to keep track of which movies you have already watched or want to watch. By implementing this API, it is easier to create a client which could keep track of movies and series to watch.
+The movie tracker web API works as a database where you can add, search, update and delete movies and series. The movies and series can be searched from the database based on different features. If the added item is already released, the API tries to retrieve its IMDb score. Items are grouped first based on type (movie or series) and after that based on genres. Any user of the API can add, edit, or remove movies to the database. 
 
-Clients using this API can contribute or gather data about movies and series for whatever purpose they find suitable, but one example could be a client able to build a list of already watched movies or making reminders for upcoming shows. 
+There are a lot of upcoming movies and series which would be interesting to watch but it is often hard to remember them or their release dates. It is also nice to keep track of which movies you have already watched or want to watch. By implementing this API, it is easier to create a client which could keep track of movies and series to watch. 
+
+Clients using this API can contribute or gather data about movies and series for whatever purpose they find suitable, but one example could be a client able to build a list of already watched movies or making reminders for upcoming shows.
+
 
 ## Main concepts and relations
 ---
@@ -142,8 +144,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 ---
 
 
-
-:pencil2: *Write here your text and draw the diagram*
+The API contains a list of movies and series added by the users of the API. A movie or series have title, actors, release date, score, and can belong to multiple genres. Genres consist of pre-defined names which are typically used in movie industry. The queried items can be filtered based on the genre, title, actors, release date, score range and type (movie or series).  
 
 
 
@@ -183,8 +184,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 ---
 
 
+Movie reminder app, which uses the API to make a list of already watched movies and series that can include upcoming shows that you are planning to watch. Users can also make reminders/countdowns for selected upcoming shows.  
 
-:pencil2: *Write here your text*
+Movie “wikipedia” application, which could query movies from the API.
 
 
 
