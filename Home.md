@@ -2,8 +2,8 @@
 |:--------------------------------------: |:----| 
 |**Group Number**|     |                        
 |**Movie Tracker** |    |                       
-|Author 1 name|         |                 
-|Author 2 name|         |                
-|Author 3 name|         |                   
+|Joona Halkola|         |                 
+|Samuli Peltomaa|         |                
+|Niklas Vaara|         |                   
 |Author 4 name|         |                               
 |Evaluation mode |      |                   
