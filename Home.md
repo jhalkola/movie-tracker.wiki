@@ -4,6 +4,5 @@
 |**Movie Tracker** |    |                       
 |Joona Halkola|         |                 
 |Samuli Peltomaa|         |                
-|Niklas Vaara|         |                   
-|Author 4 name|         |                               
+|Niklas Vaara|         |                                                
 |Evaluation mode |      |                   
