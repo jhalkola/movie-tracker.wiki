@@ -146,6 +146,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The database contains movies and series added by the users of the API. Items in the database have a type which is movie or series. Movies have title, actors, release date, score, and can belong to multiple genres. Series have the same attributes but in addition they have number of seasons and each season has number of episodes. Genres consist of pre-defined names which are typically used in movie industry and can have 0 or more movies and series. When adding an item to the database, it needs atleast title and genre(s) and other information can be added later. Items can be  queried from the databates by filtering based on the genre, title, actors, release date, score range and type. Items can be edited later on, for example original adder made a typo, added wrong information or did not add all the information.
 
+![Relationship diagram](https://i.imgur.com/JDPkY6u.png)
 
 
 ## API uses
