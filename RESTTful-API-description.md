@@ -239,7 +239,7 @@ A web API similar to our project idea is [Open Movie Database (OMDb) API](http:/
 
 OMDb is a REST API. It takes HTTP Get requests with appropriate parameters and response body only includes attributes that the requested item has. It is also stated on the their website that the API is RESTful.
 
-
+[Client](https://github.com/cristianlivella/OMDb-Client) that uses OMDb API to show information about movies and series and displaying the poster of given movie/series.
 
 
 
