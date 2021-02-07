@@ -93,11 +93,11 @@ You can get a maximum of <strong>1.75 points in this section</strong>
 
 
 
-The movie tracker web API works as a database where you can add, search, update and delete movies and series. The movies and series can be searched from the database based on different features. If the added item is already released, the API tries to retrieve its IMDb score. Items are grouped first based on type (movie or series) and after that based on genres. Any user of the API can add, edit, or remove movies to the database. 
+The movie tracker web API works as a database where you can add, search, update and delete movies and series. The movies and series can be searched from the database based on different features. If the added item is already released, the API tries to retrieve its IMDb score. Items are grouped first based on type (movie or series) and after that based on genres. Developers wanting to use this API can request an API key. The key is used to identify clients in case of some client tries to purposely vandalize the database. Any client with an API key can add, edit, or remove items in the database. 
 
 There are a lot of upcoming movies and series which would be interesting to watch but it is often hard to remember them or their release dates. It is also nice to keep track of which movies you have already watched or want to watch. By implementing this API, it is easier to create a client which could keep track of movies and series to watch. 
 
-Clients using this API can contribute or gather data about movies and series for whatever purpose they find suitable, but one example could be a client able to build a list of already watched movies or making reminders for upcoming shows.
+Clients using this API can contribute or gather data about movies and series for whatever purpose they find suitable, but one example could be a client able to build a list of already watched movies or making reminders for upcoming shows. 
 
 
 
@@ -149,7 +149,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 The database contains movies and series added by the users of the API. Items in the database have a type which is movie or series. Movies have title, actors, release date, score, and can belong to multiple genres. Series have the same attributes but in addition they have number of seasons and each season has number of episodes. Genres consist of predefined names which are typically used in movie industry and can have 0 or more movies and series. When adding an item to the database, it needs at least title and genre(s) and other information can be added later. Items can be  queried from the databases by filtering based on the genre, title, actors, release date, score range and type. Items can be edited later on, for example original adder made a typo, added wrong information or did not add all the information.
 
-![Relationship diagram](https://i.imgur.com/JDPkY6u.png)
+![Relationship diagram](https://i.imgur.com/sjoTI40.png)
 
 
 
@@ -190,9 +190,9 @@ In this section you can get a maximum of <strong>1.75 points</strong>
 
 
 
-Movie reminder app, which uses the API to make a list of already watched movies and series that can include upcoming shows that you are planning to watch. Users can also make reminders/countdowns for selected upcoming shows.  
+Movie reminder app, which uses the API to make a list of already watched movies and series that can include upcoming shows that you are planning to watch. Users can also make reminders/countdowns for selected upcoming shows. This client would make GET requests to the API to query for movies and series which the user wants to add to their “already watched” list. The client would also use POST/PUT requests to add upcoming movies or series to the database, thus able to add those to their desired list.  
 
-Movie “wikipedia” application, which could query movies from the API.
+Movie “wikipedia” application, which could query movies from the API. The API would be used to add, update and remove movies, series or details. The client would then construct wikipedia-like pages from the information it got from the API. 
 
 
 
@@ -237,7 +237,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 A web API similar to our project idea is [Open Movie Database (OMDb) API](http://www.omdbapi.com/). Most obvious difference is that OMDb does not provide any adding functionality and only provides search functionality which takes data from IMDb. The search options it provides are also slightly lacking as you must always search by either title or IMDb ID. There is additional parameters such as year of release (in case there is multiple movies with the same name) and you can specify if you want the return to have a longer plot or shorter plot of the movie/series. OMDb provides response in JSON and XML format with a lot of detailed information about the queried item. They do also provide a user-maintained movie poster database and API for it but that is behind a paywall and the site does not provide any documentation about its functionalities.
 
-OMDb is a REST API. It takes HTTP Get requests with appropriate parameters and response body only includes attributes that the requested item has. It is also stated on their website that the API is RESTful.
+OMDb is a REST API. It takes HTTP Get requests with appropriate parameters and response body only includes attributes that the requested item has. It is also stated on the their website that the API is RESTful.
 
 
 
