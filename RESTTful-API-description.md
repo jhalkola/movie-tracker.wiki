@@ -235,9 +235,9 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-A web API similar to our project idea is [Open Movie Database (OMDb) API](http://www.omdbapi.com/). Most obvious difference is that OMDb does not provide any adding functionality and only provides search functionality which takes data from IMDb. The search options it provides are also slightly lacking as you must always search by either title or IMDb ID. There is additional parameters such as year of release (incase there is multiple movies with the same name) and you can specifie if you want the return to have a longer plot or shorter plot of the movie/series. OMDb provides response in JSON and XML format with a lot of detailed information about the queried item. They do also provide a user maintained movie poster database and API for it but that if behind a paywall and the site does not provide any documentation about its functionalities.
+A web API similar to our project idea is [Open Movie Database (OMDb) API](http://www.omdbapi.com/). Most obvious difference is that OMDb does not provide any adding functionality and only provides search functionality which takes data from IMDb. The search options it provides are also slightly lacking as you must always search by either title or IMDb ID. There is additional parameters such as year of release (in case there is multiple movies with the same name) and you can specify if you want the return to have a longer plot or shorter plot of the movie/series. OMDb provides response in JSON and XML format with a lot of detailed information about the queried item. They do also provide a user maintained movie poster database and API for it but that is behind a paywall and the site does not provide any documentation about its functionalities.
 
-OMDb is a REST API. It takes HTTP Get requests with proriate parameters and response body only includes attributes that the requested item has. It is also stated on the their website that the API is RESTful.
+OMDb is a REST API. It takes HTTP Get requests with appropriate parameters and response body only includes attributes that the requested item has. It is also stated on the their website that the API is RESTful.
 
 
 
