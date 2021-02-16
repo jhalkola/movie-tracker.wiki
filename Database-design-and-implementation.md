@@ -118,8 +118,21 @@ Movie Model
 |title|String||Movie name|not nullable|| 
 |genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
-|release date|String|date in format "dd-mm-yyyy"||not nullable|| 
+|release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
+
+Series Model
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|id|Integer||Primary key|Unique, incremental|| 
+|title|String||Movie name|not nullable|| 
+|genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
+|actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
+|release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
+|score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
+|seasons|Integer|Value between 0-10|Number of season|default value 1|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
