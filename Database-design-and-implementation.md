@@ -119,7 +119,7 @@ Movie Model
 |genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release date|String|date in format "dd-mm-yyyy"||not nullable|| 
-|score|Float||IMDb score for the movie|nullable|| 
+|score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
