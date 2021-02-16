@@ -109,7 +109,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-Movie Model 
+Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
@@ -122,7 +122,7 @@ Represents a movie in the API. Includes all the information available for a movi
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 
-Series Model 
+Series Model  
 Represents a series in the API. Includes all the information available for a series.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
