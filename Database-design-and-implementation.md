@@ -109,12 +109,17 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Movie Model
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|Integer||Primary key|Unique, incremental|| 
+|title|String||Movie name|not nullable|| 
+|genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
+|actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
+|release date|String|date in format "dd-mm-yyyy"||not nullable|| 
+|score|Float|IMDb score for the movie||nullable|| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
