@@ -148,7 +148,7 @@ Represents a series in the API. Includes all the information available for a ser
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-![diagram of database models](https://i.imgur.com/zBnpFj8.png)
+![diagram of database models](https://i.imgur.com/M0ZiwJl.png)
 
 ## Database implementation
 ---
