@@ -109,15 +109,25 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
+Genre Model
+Represents a genre in the API.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
+|id|Integer||Primary key|Unique, incremental||
+|name|String||Genre name|not nullable||
+|title|String||Movie name|not nullable|| 
+|title|String||Movie name|not nullable||
+
 Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
+|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental|| 
 |title|String||Movie name|not nullable|| 
-|genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
@@ -130,11 +140,11 @@ Represents a series in the API. Includes all the information available for a ser
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental|| 
 |title|String||Movie name|not nullable|| 
-|genres|String|List of genres, separated by ","|genres of the movie|nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
-|seasons|Integer|Values over 1|Number of season|default value 1|| 
+|seasons|Integer|Values over 1|Number of season|default value 1||
+|genre|||Movie name|nullable|Foreign key| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
