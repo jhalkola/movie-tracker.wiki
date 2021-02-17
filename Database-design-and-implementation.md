@@ -117,8 +117,8 @@ Represents a genre in the API. Movies are linked to one genre at a time.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental||
 |name|String||Genre name|Unique, not nullable||
-|movies|String|||not nullable|relationship| 
-|series|String|||not nullable|relationship|
+|movies|Movie|||not nullable|relationship| 
+|series|Series|||not nullable|relationship|
 
 Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
@@ -132,7 +132,7 @@ Represents a movie in the API. Includes all the information available for a movi
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable||
-|genre|||Genre|not nullable|relationship| 
+|genre|Genre||Genre|not nullable|relationship| 
 
 Series Model  
 Represents a series in the API. Includes all the information available for a series.
@@ -147,7 +147,7 @@ Represents a series in the API. Includes all the information available for a ser
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 |seasons|Integer|Values over 1|Number of season|default value 1||
-|genre|||Genre|not nullable|relationship| 
+|genre|Genre||Genre|not nullable|relationship| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
