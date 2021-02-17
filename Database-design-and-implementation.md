@@ -117,9 +117,8 @@ Represents a genre in the API. Movies are linked to one genre at a time.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental||
 |name|String||Genre name|Unique, not nullable||
-|title|String||Movie name|not nullable|| 
-|title|String||Movie name|not nullable||
-
+|movies|String|||not nullable|Foreign key| 
+|series|String|||not nullable|Foreign key|
 Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
 
