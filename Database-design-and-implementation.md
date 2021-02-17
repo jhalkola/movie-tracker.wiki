@@ -146,7 +146,7 @@ Represents a series in the API. Includes all the information available for a ser
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
-|seasons|Integer|Values over 1|Number of season|default value 1||
+|seasons|Integer|Values over 1|Number of seasons|default value 1||
 |genre|Genre||Genre|not nullable|relationship| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
