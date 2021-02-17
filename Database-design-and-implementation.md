@@ -117,8 +117,8 @@ Represents a genre in the API. Movies are linked to one genre at a time.
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental||
 |name|String||Genre name|Unique, not nullable||
-|movies|String|||not nullable|Foreign key| 
-|series|String|||not nullable|Foreign key|
+|movies|String|||nullable|relationship| 
+|series|String|||nullable|relationship|
 
 Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
@@ -126,12 +126,13 @@ Represents a movie in the API. Includes all the information available for a movi
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
-|id|Integer||Primary key|Unique, incremental|| 
+|id|Integer||Primary key|Unique, incremental||
+|genre_id|Integer||Primary key|ondelete="CASCADE"|Foreign key|  
 |title|String||Movie name|not nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable||
-|genre|||Genre|nullable|Foreign key| 
+|genre|||Genre|nullable|relationship| 
 
 Series Model  
 Represents a series in the API. Includes all the information available for a series.
@@ -140,12 +141,13 @@ Represents a series in the API. Includes all the information available for a ser
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental|| 
+|genre_id|Integer||Primary key|ondelete="CASCADE"|Foreign key| 
 |title|String||Movie name|not nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 |seasons|Integer|Values over 1|Number of season|default value 1||
-|genre|||Genre|nullable|Foreign key| 
+|genre|||Genre|nullable|relationship| 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
