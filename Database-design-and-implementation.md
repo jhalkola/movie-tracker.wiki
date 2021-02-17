@@ -119,6 +119,7 @@ Represents a genre in the API. Movies are linked to one genre at a time.
 |name|String||Genre name|Unique, not nullable||
 |movies|String|||not nullable|Foreign key| 
 |series|String|||not nullable|Foreign key|
+
 Movie Model  
 Represents a movie in the API. Includes all the information available for a movie.
 
