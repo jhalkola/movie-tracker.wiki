@@ -116,7 +116,7 @@ Represents a genre in the API. Movies are linked to one genre at a time.
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental||
-|name|String||Genre name|not nullable||
+|name|String||Genre name|Unique, not nullable||
 |title|String||Movie name|not nullable|| 
 |title|String||Movie name|not nullable||
 
