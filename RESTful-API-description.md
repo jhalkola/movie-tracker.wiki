@@ -147,7 +147,7 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-API contains movies and series added by the users. Movies and series are group into lists under genres. Movies have title, actors, release date, score, and can belong to multiple genres. Genres consist of predefined names which are typically used in movie industry. Series have the same attributes but in addition they have number of seasons. When adding an item, it needs at least title and genre(s) and other information can be added later. Items can be queried by filtering based on the genre, title, actors, release date, score range and type.
+API contains movies and series added by the users. Movies and series are group into lists under genres. Movies have title, actors, release date, score, and genre. Genres consist of predefined names which are typically used in movie industry. Series have the same attributes but in addition they have number of seasons. When adding an item, it needs at least title and genre(s) and other information can be added later. Items can be queried by filtering based on the genre, title, actors, release date, score range and type.
 
 ![Relationship diagram](https://i.imgur.com/Ky7BT4N.png)
 
