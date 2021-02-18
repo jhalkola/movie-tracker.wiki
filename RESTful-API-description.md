@@ -248,6 +248,4 @@ OMDb is a REST API. It takes HTTP Get requests with appropriate parameters and r
 |:------: |:----------:|:----------------:|
 |Deadline 1|Joona|6h| 
 |Deadline 1|Samuli|6h| 
-|Deadline 1|Niklas|6h|
-|||| 
-|||| 
+|Deadline 1|Niklas|6h|  
