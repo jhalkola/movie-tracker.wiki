@@ -109,7 +109,7 @@ You can get a maximum of <strong>3.25</strong> points after completing this sect
 
 :pencil2: *The table can have the following structure*
 
-Genre Model
+Genre Model  
 Represents a genre in the API. Movies are linked to one genre at a time.
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
