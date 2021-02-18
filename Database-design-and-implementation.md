@@ -286,8 +286,6 @@ In this section you can get a maximum of <strong>2.5</strong> points.
 ## Resources allocation 
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Deadline 2|Joona|8h| 
+|Deadline 2|Samuli|8h| 
+|Deadline 2|Niklas|8h| 
