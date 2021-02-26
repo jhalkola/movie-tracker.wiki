@@ -127,10 +127,10 @@ Represents a movie in the API. Includes all the information available for a movi
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniqueness, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental||
-|genre_id|Integer||Primary key|ondelete="CASCADE"|Foreign key|  
+|genre_id|Integer|||ondelete="CASCADE"|Foreign key|  
 |title|String||Movie name|not nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
-|release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
+|release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable||
 |genre|Genre||Genre|not nullable|relationship| 
 
@@ -141,10 +141,10 @@ Represents a series in the API. Includes all the information available for a ser
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
 |id|Integer||Primary key|Unique, incremental|| 
-|genre_id|Integer||Primary key|ondelete="CASCADE"|Foreign key| 
+|genre_id|Integer|||ondelete="CASCADE"|Foreign key| 
 |title|String||Movie name|not nullable|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
-|release_date|String|date in format "dd-mm-yyyy"||not nullable|| 
+|release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 |seasons|Integer|Values over 1|Number of seasons|default value 1||
 |genre|Genre||Genre|not nullable|relationship| 
