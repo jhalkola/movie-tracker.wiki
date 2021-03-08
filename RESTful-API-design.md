@@ -170,11 +170,14 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Genre Collection|x||||| 
+|Genre|x|||||  
+|Movie Colletion|x|||x||  
+|Movies by Genre|x||||| 
+|Movie|x|x|||x|  
+|Series Collection|x|||x||
+|Series by Genre|x|||||
+|Series|x|x|||x|  
 
 
 
