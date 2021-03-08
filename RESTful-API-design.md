@@ -117,7 +117,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Genre Collection|/api/genres/|All gernes|
+|Genre Collection|/api/genres/|All genres|
 |Movie Collection|/api/movies/|All movies|
 |Movies by Genre|/api/{genre}/movies/|All movies in a genre|
 |Movie|/api/movies/{movie}/|A movie by name|
