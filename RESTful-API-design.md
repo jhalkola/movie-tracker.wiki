@@ -117,8 +117,15 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|Genre Collection|/api/genres/|All gernes|
+|Movie Collection|/api/movies/|All movies|
+|Movies by Genre|/api/{genre}/movies/|All movies in a genre|
+|Movie|/api/movies/{movie}/|A movie by name|
+|Series Collection|/api/series/|All series|
+|Series by Genre|/api/{genre}/series/|All series in a genre|
+|Series|/api/series/{series}/|A series by name|
+
+
 
 
 :pencil2: *Draw here your state machine diagram*
