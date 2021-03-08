@@ -118,19 +118,19 @@ You can get a maximum of 2.5 points after completing this section.
 |  Resource name       | Resource url | Resource description |
 |:-------------------: |:------------:|:--------------------:|
 |Genre Collection|/api/genres/|All genres|
+|Genre|/api/genres/{genre}/|Genre by name|
 |Movie Collection|/api/movies/|All movies|
-|Movies by Genre|/api/{genre}/movies/|All movies in a genre|
+|Movies by Genre|/api/genres/{genre}/movies/|All movies in a genre|
 |Movie|/api/movies/{movie}/|A movie by name|
 |Series Collection|/api/series/|All series|
-|Series by Genre|/api/{genre}/series/|All series in a genre|
+|Series by Genre|/api/genres/{genre}/series/|All series in a genre|
 |Series|/api/series/{series}/|A series by name|
-
 
 
 
 :pencil2: *Draw here your state machine diagram*
 
-
+[State diagram](https://i.imgur.com/zex5kh6.png)
 
 ## Uniform interface
 
