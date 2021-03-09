@@ -305,6 +305,15 @@ You can get a maximum of 8.0 points in this section:
 
 :pencil2: *Write here your text*
 
+Our API uses Hypermedia format in form of mason+json for requests and responses. API provides hyperlinks for accessing other related resources.
+
+Addressability: The API uses movie or series name as unique identifier for each resource.
+
+Uniform interface: The API only uses HTTP methods GET, PUT, POST, and DELETE, thus conforms to the RESTful principles.
+
+Connectedness: Every resource in the API is connected to at least one other resource, thus every resource can be accessed from the API entry point. 
+
+Statelesness: API does not need to save state of clients as can parse next resource URL from the HTTP response. Reponse are not dependent on other requests made by a client.
 
 
 ## Resources allocation
