@@ -319,7 +319,6 @@ Statelesness: API does not need to save state of clients as can parse next resou
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Deadline 3|Joona|8h| 
+|Deadline 3|Samuli|8h| 
+|Deadline 3|Niklas|8h|  
