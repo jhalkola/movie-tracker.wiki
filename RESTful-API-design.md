@@ -130,7 +130,7 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *Draw here your state machine diagram*
 
-![State diagram](https://i.imgur.com/zaCvDUJ.png)
+![State diagram](https://i.imgur.com/zex5kh6.png)
 
 ## Uniform interface
 
@@ -171,11 +171,11 @@ ___
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Genre Collection|x||||| 
-|Genre|x|||x||  
-|Movie Colletion|x|||||  
+|Genre|x|||||  
+|Movie Colletion|x|||x||  
 |Movies by Genre|x||||| 
 |Movie|x|x|||x|  
-|Series Collection|x|||||
+|Series Collection|x|||x||
 |Series by Genre|x|||||
 |Series|x|x|||x|  
 
