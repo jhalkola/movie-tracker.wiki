@@ -129,7 +129,7 @@ Represents a movie in the API. Includes all the information available for a movi
 |id|Integer||Primary key|Unique, incremental||
 |genre_id|Integer|||ondelete="CASCADE"|Foreign key|  
 |title|String||Movie name|not nullable|| 
-|uuid|String||Unique identifier|not nullable, unique|auto-generated| 
+|uuid|String||Unique identifier|not nullable, unique, auto-generated|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable||
@@ -144,7 +144,7 @@ Represents a series in the API. Includes all the information available for a ser
 |id|Integer||Primary key|Unique, incremental|| 
 |genre_id|Integer|||ondelete="CASCADE"|Foreign key| 
 |title|String||Movie name|not nullable|| 
-|uuid|String||Unique identifier|not nullable, unique|auto-generated| 
+|uuid|String||Unique identifier|not nullable, unique, auto-generated||  
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
 |release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
