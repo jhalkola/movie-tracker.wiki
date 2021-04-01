@@ -172,11 +172,11 @@ ___
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
 |Genre Collection|x||||| 
 |Genre|x|||||  
-|Movie Colletion|x|||x||  
-|Movies by Genre|x||||| 
+|Movie Colletion|x|||||  
+|Movies by Genre|x|||x|| 
 |Movie|x|x|||x|  
-|Series Collection|x|||x||
-|Series by Genre|x|||||
+|Series Collection|x|||||
+|Series by Genre|x|||x||
 |Series|x|x|||x|  
 
 
