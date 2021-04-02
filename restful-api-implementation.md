@@ -76,6 +76,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: *Write here your text*
 
+* Genre collection
+* Movie Collection
+* Series Collection
+* Movies by Genre
+* Series by Genre
+* Genre
+* Movie
+* Series
 
 
 ## Resources implementation
