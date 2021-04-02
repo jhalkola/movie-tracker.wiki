@@ -87,16 +87,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 Supported request for resources
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Genre Collection|x||||| 
-|Genre|x|||||  
-|Movie Colletion|x|||||  
-|Movies by Genre|x|||x|| 
+|         | **GET**|**PUT**|**POST**|**DELETE**|
+|:------: |:------:|:-----:|:------:|:--------:|
+|Genre Collection|x|||| 
+|Genre|x||||  
+|Movie Colletion|x||||  
+|Movies by Genre|x||x|| 
 |Movie|x|x|||x|  
-|Series Collection|x|||||
-|Series by Genre|x|||x||
-|Series|x|x|||x|  
+|Series Collection|x||||
+|Series by Genre|x||x||
+|Series|x|x||x|  
 
 
 ## Resources implementation
