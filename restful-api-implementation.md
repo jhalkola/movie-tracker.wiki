@@ -93,7 +93,7 @@ Supported request for resources
 |Genre|x||||  
 |Movie Colletion|x||||  
 |Movies by Genre|x||x|| 
-|Movie|x|x|||x|  
+|Movie|x|x||x|  
 |Series Collection|x||||
 |Series by Genre|x||x||
 |Series|x|x||x|  
