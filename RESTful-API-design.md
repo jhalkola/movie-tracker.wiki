@@ -307,9 +307,11 @@ You can get a maximum of 8.0 points in this section:
 
 Our API uses Hypermedia format in form of mason+json for requests and responses. API provides hyperlinks for accessing other related resources.
 
-Addressability: The API uses movie or series name as unique identifier for each resource.
+Addressability: The API exposes each resource by using URI(s). For example, information about individual movie in the API can be found
+with /api/movies/{movie uuid}/ or /api/genres/{genre name}/movies/{movie uuid}/.
 
-Uniform interface: The API only uses HTTP methods GET, PUT, POST, and DELETE, thus conforms to the RESTful principles.
+Uniform interface: Our API conforms to uniform interface provided by HTTP. GET, PUT, POST, and DELETE are used to access and
+manipulate resources. For example, in movies-by-genre and series-by-genre, POST method can be used to add new movie/series to the API. 
 
 Connectedness: Every resource in the API is connected to at least one other resource, thus every resource can be accessed from the API entry point. 
 
