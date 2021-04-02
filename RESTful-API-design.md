@@ -315,7 +315,7 @@ with /api/movies/{movie uuid}/ or /api/genres/{genre name}/movies/{movie uuid}/.
 Uniform interface: Our API conforms to uniform interface provided by HTTP. GET, PUT, POST, and DELETE are used to access and
 manipulate resources. For example, in movies-by-genre and series-by-genre, POST method can be used to add new movie/series to the API. 
 
-Connectedness: Every resource in the API is connected to at least one other resource. Every resource can be eventually accessed from other resources by following control links from resource representations. [State diagram](https://github.com/jhalkola/movie-tracker/wiki/RESTful-API-design#statediagram)
+Connectedness: Every resource in the API is connected to at least one other resource. Every resource can be eventually accessed from other resources by following control links from resource representations. [State diagram](https://github.com/jhalkola/movie-tracker/wiki/RESTful-API-design#state-diagram)
 
 Statelesness: API does not need to save state of clients as can parse next resource URL from the HTTP response. Reponse are not dependent on other requests made by a client.
 
