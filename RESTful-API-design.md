@@ -121,10 +121,10 @@ You can get a maximum of 2.5 points after completing this section.
 |Genre|/api/genres/{genre}/|Genre by name|
 |Movie Collection|/api/movies/|All movies|
 |Movies by Genre|/api/genres/{genre}/movies/|All movies in a genre|
-|Movie|/api/movies/{uuid}/<br>/api/genres/{genre}/movies/{uuid}/|A movie by name|
+|Movie|/api/movies/{uuid}/|A movie by name|
 |Series Collection|/api/series/|All series|
 |Series by Genre|/api/genres/{genre}/series/|All series in a genre|
-|Series|/api/series/{uuid}/<br>/api/genres/{genre}/series/{uuid}/|A series by name|
+|Series|/api/series/{uuid}/|A series by name|
 
 
 
