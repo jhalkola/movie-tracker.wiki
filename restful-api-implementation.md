@@ -222,9 +222,8 @@ In this section you can get a maximum of <strong>12</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+|Deadline 4|Joona|| 
+|Deadline 4|Samuli|| 
+|Deadline 4|Niklas|| 
 
 
