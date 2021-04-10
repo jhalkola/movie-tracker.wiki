@@ -131,7 +131,7 @@ Represents a movie in the API. Includes all the information available for a movi
 |title|String||Movie name|not nullable|| 
 |uuid|String||Unique identifier|not nullable, unique, auto-generated|| 
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
-|release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
+|release_date|String|date in ISO 8601 format "yyyy-mm-dd", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable||
 |genre|Genre||Genre|not nullable|relationship| 
 
@@ -146,7 +146,7 @@ Represents a series in the API. Includes all the information available for a ser
 |title|String||Movie name|not nullable|| 
 |uuid|String||Unique identifier|not nullable, unique, auto-generated||  
 |actors|String|List of actors, separated by ","|Actors in the movie|nullable|| 
-|release_date|String|date in format "dd-mm-yyyy", verification done before entering to DB||not nullable|| 
+|release_date|String|date in ISO 8601 format "yyyy-mm-dd", verification done before entering to DB||not nullable|| 
 |score|Float|Value between 0-10|IMDb score for the movie|nullable|| 
 |seasons|Integer|Values over 1|Number of seasons|default value 1||
 |genre|Genre||Genre|not nullable|relationship| 
