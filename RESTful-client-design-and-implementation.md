@@ -116,6 +116,8 @@ You can get a maximum of 2.0 points in this section:
 
 :pencil2: *Write here your text*
 
+Description:  
+Goal of this application is to provide place to gather and add information about movies and series, similar to IMDb. The client uses MovieTracker API to get, add, edit, and delete movies and series. In addition to information about individual movies/series, API offers methods to get collection of all movies/series or collection of movies/series filtered by genre. API is open to use by anyone, relies on the community to keep the information correct. 
 
 
 ## Client design
