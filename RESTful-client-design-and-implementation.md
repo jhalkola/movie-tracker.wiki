@@ -91,8 +91,11 @@ Provide a use case diagram of your application. For each case, specify which is 
 </bloquote>
 
 </details>
-
 ---
+
+# Use Case Diagram
+
+![Use case diagram](https://github.com/jhalkola/movie-tracker/wiki/uploads/use_case_diagram.png)
 
 ---
 <details>
