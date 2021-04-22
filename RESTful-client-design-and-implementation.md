@@ -126,8 +126,6 @@ Goal of this application is to provide place to gather and add information about
 ## Client design
 ### GUI layout
 
-![Use case diagram](https://github.com/jhalkola/movie-tracker/wiki/uploads/all_movies.png)
-![Use case diagram](https://github.com/jhalkola/movie-tracker/wiki/uploads/edit_movie.png)
 ---
 <details>
 <summary>
@@ -141,7 +139,8 @@ Draw a diagram of the client layout. Students can use any software they want to 
 </details>
 
 ---
-
+![Use case diagram](https://github.com/jhalkola/movie-tracker/wiki/uploads/all_movies.png)
+![Use case diagram](https://github.com/jhalkola/movie-tracker/wiki/uploads/edit_movie.png)
 ---
 <details>
 <summary>
