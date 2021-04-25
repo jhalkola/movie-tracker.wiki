@@ -198,6 +198,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+![Workflow diagram](https://i.imgur.com/WWFx39d.png)
+
 ## Client implementation
 
 ---
