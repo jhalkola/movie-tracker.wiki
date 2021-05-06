@@ -170,7 +170,10 @@ Comment where you encountered the main difficulties while doing your project wor
 
 Difficult:  
 * Thorough API testing was one of the more difficult parts of the project. While some of the testing was easy, it was difficult to get everything tested as in some cases it was not clear what should be done in the testing.  
+* API design was quite difficult to do as ideas behind RESTful API were not clear to us. Also, no one on our group had any background with web development so this was the first time doing tasks related to it.
 
+Easy:  
+* We thought that implementing the API rather easy and straight forward task to do. With clear instructions there wasn't anything difficult tasks with simple course project.
 
 
 ## Comments about the course
@@ -208,6 +211,9 @@ Make sincere comments about the course. How this course could be improved? What 
 ---
 
 :pencil2: *Write here your text*
+
+We thought that lovelace exercises were good and gave enough instructions to help with build our own API.  
+For improvement, there should be better instructions on some of the exercise tasks. Exercise 2, API Bluebrint Artist was difficult to do as there was not enough instructions and in some cases, the checker did not let a correctly done task.
 
 
 ## Resources allocation
