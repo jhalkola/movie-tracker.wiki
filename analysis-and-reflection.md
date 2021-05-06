@@ -78,6 +78,15 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: *Write here your text*
 
+API:  
+In our models we have IMDb score as one of the properties but right now users have to manually input it. In future work we could try to fetch the score automatically straight from IMDb. The manual input method could still be there if the automatic fetch functionality fails for some reason.
+
+In later stages in the course we noticed that some of our resource could benefit of being connected to some resources to which they are not at the moment. For example, from movie/series by genre collections could be connected to all movies/series. This would help with navigating the API a little bit.
+
+Client:  
+Our client's UI is clearly visually lacking as it is very simple. Without too much work we could make better tables for all the lists to make them a bit easier to read. Also headers for each page should be added to easily identify which page of the client is currently open.
+
+Beside of the lacking visual, we could implement a search functionality. In our test cases the API did not have too many items in it but if this was used by even hundreds of people, there would be too many items to go through by hand. We could also implement tests for the client to be sure that it always works correctly after API changes.
 
 
 ## Lessons learnt
