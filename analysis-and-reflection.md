@@ -126,6 +126,9 @@ Discuss in this section the things that you would have done differently if you s
 
 :pencil2: *Write here your text*
 
+We would have used more time to design models and resources, as we changed our design a few times which led to unnessecary work because all of our diagrams had to be redone.
+
+On positive side of things we noticed that doing tests for data models and API is very useful.
 
 
 ## Comments about the project
@@ -164,6 +167,9 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 :pencil2: *Write here your text*
+
+Difficult:  
+* Thorough API testing was one of the more difficult parts of the project. While some of the testing was easy, it was difficult to get everything tested as in some cases it was not clear what should be done in the testing.  
 
 
 
