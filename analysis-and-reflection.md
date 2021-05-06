@@ -219,8 +219,6 @@ For improvement, there should be better instructions on some of the exercise tas
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Deadline 5|Joona|1h| 
+|Deadline 5|Samuli|1h| 
+|Deadline 5|Niklas|1h| 
